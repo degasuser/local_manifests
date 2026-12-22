@@ -1,17 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
     <!-- Lunaris AOSP 16.2 (Android 16 QPR2, LineageOS 23.2 base) for Xiaomi 14T (degas).
-         Device tree: lunaris-16 branch of degasuser/device_xiaomi_degas (forked from
-         notnotshuts lineage-23.2). Vendor generated from stock OS3.0.306.0.WNEEUXM.
-         Flash stock 306 (fastboot) first: no firmware is packaged.
-         GApps: PixelOS-AOSP vendor/pixel/gms sixteen-qpr2. -->
+         Device tree: lunaris-16 branch of degasuser/device_xiaomi_degas with
+         MiuiCamera 6.x + Leica support (MiSys/HypSys, aidlbgservice, miuicamera_app
+         SEPolicy, signature bypass, shims). Vendor and kernel from stock
+         OS3.0.4.0.WNEMIXM. GApps come from vendor/pixel/gms that Lunaris AOSP
+         ships in its own manifest (snippets/lunaris.xml), so this local manifest
+         does NOT add vendor/pixel/gms.
+         Flash stock OS3.0.4.0.WNEMIXM (fastboot) first: no firmware is packaged. -->
     <remote name="gh" fetch="https://github.com" />
-    <remote name="gl" fetch="https://gitlab.com" />
-    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="e8bd351046ae859f48fdfd1ae2eab988aeee1cf2" />
-    <project name="degasuser/device_xiaomi_degas-kernel" path="device/xiaomi/degas-kernel" remote="gh" revision="2c92d0511b0d534313d567232b7e28ffebaa3f14" />
-    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="455dca92725a1ff8789c1dea1b2824412d96d580" />
+    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="2267f3032a1ad9ae0bc10ca2b523df05a476dc38" />
+    <project name="mt6897-degas/android_device_xiaomi_degas-kernel" path="device/xiaomi/degas-kernel" remote="gh" revision="3e230a13ded527d3926abc6aaebd4cfb70d5796e" />
+    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="39a0da2bb504ef28cfbdfe3194abd49357160300" />
     <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="68f9be72a32bca66e7c63d69e9739b18f13c8b48" />
     <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="942fd15e260a1fe75121038fe45c2f5bd0646be4" />
     <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="b1c50f4903504168e7bd0e32b44c72d139d38d09" />
-    <project name="PixelOS-AOSP/proprietary_vendor_pixel_gms" path="vendor/pixel/gms" remote="gl" revision="sixteen-qpr2" clone-depth="1" />
 </manifest>
