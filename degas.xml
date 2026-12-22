@@ -1,18 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
-    <!-- Lunaris AOSP 16.2 (Android 16 QPR2, LineageOS 23.2 base) for Xiaomi 14T (degas).
-         Device tree: lunaris-16 branch of degasuser/device_xiaomi_degas with
-         MiuiCamera 6.x + Leica support (MiSys/HypSys, aidlbgservice, miuicamera_app
-         SEPolicy, signature bypass, shims). Vendor and kernel from stock
-         OS3.0.4.0.WNEMIXM. GApps come from vendor/pixel/gms that Lunaris AOSP
-         ships in its own manifest (snippets/lunaris.xml), so this local manifest
-         does NOT add vendor/pixel/gms.
-         Flash stock OS3.0.4.0.WNEMIXM (fastboot) first: no firmware is packaged. -->
+    <!-- PixelExperience 14 / 14 Plus (Android 14) for Xiaomi 14T (degas).
+         Device tree: pe-14 branch of degasuser/device_xiaomi_degas (aosp_degas),
+         with self-contained stock GKI 6.1.78-android14-11 kernel prebuilts under
+         prebuilts/. Vendor generated directly from stock HyperOS 1.0 EEA
+         OS1.0.12.0.UNEEUXM (V816.0.12.0.UNEEUXM, 2024-11-15).
+         GApps come from vendor/gms in PixelExperience's own manifest.
+         hardware_xiaomi is removed first to replace PixelExperience's repo with
+         LineageOS lineage-21 without duplicate path collisions.
+         Flash stock OS1.0.12.0.UNEEUXM (fastboot) first: no firmware is packaged. -->
     <remote name="gh" fetch="https://github.com" />
-    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="2267f3032a1ad9ae0bc10ca2b523df05a476dc38" />
-    <project name="mt6897-degas/android_device_xiaomi_degas-kernel" path="device/xiaomi/degas-kernel" remote="gh" revision="3e230a13ded527d3926abc6aaebd4cfb70d5796e" />
-    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="39a0da2bb504ef28cfbdfe3194abd49357160300" />
-    <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="68f9be72a32bca66e7c63d69e9739b18f13c8b48" />
-    <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="942fd15e260a1fe75121038fe45c2f5bd0646be4" />
-    <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="b1c50f4903504168e7bd0e32b44c72d139d38d09" />
+    <remove-project name="hardware_xiaomi" />
+    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="dc391d2929152b01a31bd597751a10e237cb6100" />
+    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="2ca20de521e3f5fa53fddb76ee46392f21dbd320" />
+    <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="d3b422e37e83d09301efcdfc7beca4c3c9344155" />
+    <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="dc4e80cf899eea53fde64fac3cfb91300c58b164" />
+    <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="9d3404ed69414981622155625b06a58ba544f798" />
+    <project name="LineageOS/android_vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" remote="gh" revision="b8de11976adfc335a2c2981605a40a5e1062ea4a" />
 </manifest>
