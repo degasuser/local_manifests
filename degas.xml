@@ -13,7 +13,7 @@
     <remove-project name="vendor_gms" />
     <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="gh" revision="fourteen" />
     <project name="yuztra/vendor_gms" path="vendor/gms" remote="gl" revision="uma" clone-depth="1" />
-    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="484049504d48b1f5c2761a3dde8ff0ecaaf28901" />
+    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="302768206921ac482eb2b7b2d721ed9a4dab1c1d" />
     <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="f4a8cec11c94a750d95105d65cc26c2b475dca40" />
     <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="d3b422e37e83d09301efcdfc7beca4c3c9344155" />
     <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="dc4e80cf899eea53fde64fac3cfb91300c58b164" />
