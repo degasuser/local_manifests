@@ -13,5 +13,4 @@
     <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="d3b422e37e83d09301efcdfc7beca4c3c9344155" />
     <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="dc4e80cf899eea53fde64fac3cfb91300c58b164" />
     <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="9d3404ed69414981622155625b06a58ba544f798" />
-    <project name="LineageOS/android_vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" remote="gh" revision="b8de11976adfc335a2c2981605a40a5e1062ea4a" />
 </manifest>
