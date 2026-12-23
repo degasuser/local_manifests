@@ -6,11 +6,8 @@
          prebuilts/. Vendor generated directly from stock HyperOS 1.0 EEA
          OS1.0.12.0.UNEEUXM (V816.0.12.0.UNEEUXM, 2024-11-15).
          GApps come from vendor/gms in PixelExperience's own manifest.
-         hardware_xiaomi is removed first to replace PixelExperience's repo with
-         LineageOS lineage-21 without duplicate path collisions.
          Flash stock OS1.0.12.0.UNEEUXM (fastboot) first: no firmware is packaged. -->
     <remote name="gh" fetch="https://github.com" />
-    <remove-project name="hardware_xiaomi" />
     <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="dc391d2929152b01a31bd597751a10e237cb6100" />
     <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="2ca20de521e3f5fa53fddb76ee46392f21dbd320" />
     <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="d3b422e37e83d09301efcdfc7beca4c3c9344155" />
