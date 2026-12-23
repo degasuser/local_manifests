@@ -13,8 +13,8 @@
     <remove-project name="vendor_gms" />
     <project name="PixelExperienceArchive/external_faceunlock" path="external/faceunlock" remote="gh" revision="fourteen" />
     <project name="yuztra/vendor_gms" path="vendor/gms" remote="gl" revision="uma" clone-depth="1" />
-    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="302768206921ac482eb2b7b2d721ed9a4dab1c1d" />
-    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="f4a8cec11c94a750d95105d65cc26c2b475dca40" />
+    <project name="degasuser/device_xiaomi_degas" path="device/xiaomi/degas" remote="gh" revision="a24b70e004aa4f71837253ffd8c84ba78a354f1f" />
+    <project name="degasuser/vendor_xiaomi_degas" path="vendor/xiaomi/degas" remote="gh" revision="c8fd36a534f4b56c361002d73c1f99c44779c95b" />
     <project name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" remote="gh" revision="d3b422e37e83d09301efcdfc7beca4c3c9344155" />
     <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="gh" revision="dc4e80cf899eea53fde64fac3cfb91300c58b164" />
     <project name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="gh" revision="9d3404ed69414981622155625b06a58ba544f798" />
